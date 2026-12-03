@@ -1,9 +1,9 @@
-# Estado da entrega — trilha opcional de sete dias
+# Estado da entrega — 02/12/2026
 
-Adicionada trilha para as 21 combinações de situação e faixa etária. Cada um dos sete dias tem explicação, alternativas contextuais, cuidado por idade e reflexão. Dia sete encerra com revisão das ações e aprendizagens que o responsável realmente praticou, sem inferir resultado da criança.
+Página de vendas e experiência públicas consultadas nesta data. Acrescentados cinco fluxos: telefone/telas; medo de contar um erro; separação e mudanças na família; discussões e limites; reparação de uma fala do adulto. Rejeição e vergonha agora incluem família, amigos e escola.
 
-Disponível pela navegação e ao concluir Meu guia. Progresso visual em porcentagem e dias marcados, reversível, sem ranking ou avaliação da criança. Todas as etapas estão abertas; segurança e apoio profissional não aguardam calendário.
+Doze situações × três faixas etárias = 36 combinações de conversa e 36 trilhas de sete dias (252 orientações diárias). Cada novo caso inclui abertura por idade, resposta a evitar, cuidado, acompanhamento e sete variações contextuais da trilha. Biblioteca e seleção organizadas por assunto.
 
-Marcações por combinação ficam apenas na sessão. Para retomar outro dia, o usuário pode baixar e reabrir arquivo de progresso, que contém situação, faixa etária e identificadores de dias. Leitura é local, sem envio; campos e limites são validados. Nenhum dado de criança ou relato íntimo é solicitado. O salvamento das ferramentas gerais permanece separado e opcional.
+Marcações, impressão, TXT, backup e restauração aplicam-se aos novos fluxos. IDs antigos e formato de arquivos preservados. Não foram adicionados analytics, coleta de relatos, campos de dados pessoais, checkout ou integrações externas. Acesso e SAC continuam na operação existente.
 
-Prévia de impressão organizada por dias, checklist para o papel, instruções de A4/PDF e download TXT com conteúdo completo e marcações. O documento inclui contexto e idade e orienta guardar com cuidado. Sem alteração de acesso, checkout ou SAC.
+O conteúdo é educativo, sem avaliação individual, tratamento, promessa de abertura da criança ou resultado. Risco exige apoio adequado sem aguardar trilha. Referências e limites em FONTES.md e VERIFICACOES.md.

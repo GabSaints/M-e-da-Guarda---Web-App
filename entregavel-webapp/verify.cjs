@@ -12,10 +12,14 @@ function boot(saved,{readFail=false,writeFail=false}={}){
 }
 (async()=>{
  const app=boot(),C=app.context.MG_CONTENT;
- check(Object.keys(C.ages).length===3,'Three published age bands');check(Object.keys(C.routes).length===7,'Seven situations including solitude');
+ check(Object.keys(C.ages).length===3,'Three published age bands');check(Object.keys(C.routes).length===12,'Twelve situations with family conversations');
  for(const page of ['inicio','guia','situacoes','praticas','recursos','privacidade','seguranca','ajuda','desconhecida','roteiro','trilha'])check(app.navigate(page).length>100,'Render '+page);
  check(!/sete dias|7 dias|DEMONSTRAÇÃO|premium/i.test(app.navigate('inicio')),'No time-limited or premium framing');
  check(app.navigate('ajuda').includes('https://sac.maedaguarda.com.br/'),'Preserve SAC');
+ check(C.groups.every(g=>Object.values(C.routes).some(r=>r.group===g.id)),'All sections have routes');check(Object.values(C.routes).every(r=>C.groups.some(g=>g.id===r.group)),'Every case appears in a group');
+ for(const id of ['screens','mistake','familyChange','conflict','repair']){check(C.routes[id].trailVariations.length===7,'New case has seven contextual day variations');check(C.routes[id].next.length>100,'New case has follow-up and escalation');}
+ const oldBackup={format:'mg-trail-v1',route:'excluded',age:'middle',days:[1,2]};const legacy=boot();check(legacy.context.MG_TRAIL.restore(oldBackup)&&legacy.context.MG_TRAIL.snapshot('excluded','middle').length===2,'Previous trail files still restore');
+
  app.navigate('guia');app.context.selected='unclear';app.context.selectedAge='';app.submit();check(app.element('#status').textContent.includes('faixa etária'),'Reject missing age');
  for(const [id,r] of Object.entries(C.routes)){
    check(new Set(Object.values(r.ages)).size===3,'Distinct age openings '+id);
@@ -71,5 +75,5 @@ function boot(saved,{readFail=false,writeFail=false}={}){
  app.action('copy',{copy:'repair'});await Promise.resolve();check(app.context.copied===C.repair,'Repair phrase copy');
  restored.context.MG_PROGRESS.reset();check(restored.store.size===0,'Remove saved record');check(boot('{broken').context.MG_PROGRESS.snapshot().warning,'Corrupt record recovery');check(boot(null,{readFail:true}).context.MG_PROGRESS.snapshot().warning,'Blocked read recovery');const blocked=boot(null,{writeFail:true});blocked.context.MG_PROGRESS.setRemember(true);check(!blocked.context.MG_PROGRESS.snapshot().remember,'Blocked storage remains session only');
  for(const file of ['index.html','app.css'])for(const match of fs.readFileSync(file,'utf8').matchAll(/(?:src="|href="|url\(')([^"')]+)(?:"|'\))/g)){const target=match[1];if(/^(https?:|#)/.test(target))continue;check(fs.existsSync(target),'Local file '+target)}
- console.log(`${count} verificações passaram: 21 combinações de situação/idade, cópia, TXT, impressão, sete ferramentas, links antigos, proteção e privacidade. DOM simulado; revisão visual separada.`);
+ console.log(`${count} verificações passaram: ${Object.keys(C.routes).length*Object.keys(C.ages).length} combinações de situação/idade, cópia, TXT, impressão, sete ferramentas, links antigos, proteção e privacidade. DOM simulado; revisão visual separada.`);
 })().catch(e=>{console.error(e);process.exitCode=1});

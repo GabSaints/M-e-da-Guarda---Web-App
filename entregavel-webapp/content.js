@@ -14,7 +14,8 @@ window.MG_CONTENT = {
         "young": "Teve uma coisa legal ou chata hoje que você quer me contar?",
         "middle": "Quer me contar uma coisa do seu dia, agora ou mais tarde?",
         "older": "Percebi você mais quieto. Quer conversar, ficar um pouco junto ou prefere outro momento?"
-      }
+      },
+      "group": "connection"
     },
     "alone": {
       "label": "Parece passar mais tempo sozinho",
@@ -29,22 +30,24 @@ window.MG_CONTENT = {
         "young": "Você gosta de brincar assim ou queria brincar com alguém?",
         "middle": "Como você se sente quando fica sozinho no recreio?",
         "older": "Esses momentos sozinho são uma escolha sua ou estão sendo difíceis? Que apoio você gostaria de ter?"
-      }
+      },
+      "group": "connection"
     },
     "excluded": {
       "label": "Conta que é ignorado ou fica de fora",
-      "intro": "Acolha a experiência sem culpar a criança nem concluir de imediato que é bullying. Procure entender o contexto e se isso se repete; a escola pode ajudar a avaliar o que está acontecendo.",
+      "intro": "A rejeição pode acontecer entre colegas, amigos ou familiares. Acolha a experiência sem culpar a criança nem concluir de imediato que é bullying; procure contexto e perceba se há repetição, discriminação ou intimidação.",
       "question": "Obrigado por me contar. Como foi esse momento para você?",
       "follow": "Uma pergunta de cada vez: isso aconteceu outras vezes? Que ajuda você gostaria de receber?",
       "avoid": "“Se eles não ligam, faça outros amigos e pronto.”",
       "reason": "Trocar de grupo pode não ser simples. Primeiro reconheça o que a criança sentiu.",
-      "today": "Escute o relato, reconheça que ficar de fora pode doer e pergunte como ela quer ser apoiada.",
-      "next": "Se houver repetição, discriminação, medo ou sofrimento, converse com a escola e combine proteção e acompanhamento. Não deixe a criança resolver tudo sozinha.",
+      "today": "Ouça o relato, reconheça que ficar de fora pode doer e pergunte onde isso acontece e que apoio faria sentido, uma pergunta de cada vez. Não exponha a história a uma conversa coletiva da família.",
+      "next": "Se houver repetição, discriminação, medo ou sofrimento, envolva os adultos responsáveis pelo ambiente e combine acompanhamento. Na escola, converse com a equipe; em família, procure um adulto seguro e evite expor o relato em grupos. Ameaças ou violência exigem proteção adequada agora.",
       "ages": {
         "young": "Você queria brincar junto e ficou de fora? Quer me contar como foi?",
         "middle": "Você disse que falou e ninguém respondeu. Como foi isso para você?",
         "older": "Quando você diz que te ignoram, o que tem acontecido? Você prefere que eu escute primeiro ou pense em opções com você?"
-      }
+      },
+      "group": "connection"
     },
     "fear": {
       "label": "Está com medo de ir à escola",
@@ -59,22 +62,24 @@ window.MG_CONTENT = {
         "young": "Tem alguma coisa na escola que está te dando medo?",
         "middle": "Quando você pensa em ir à escola, qual parte te preocupa mais?",
         "older": "Quero entender o que está difícil na escola sem tirar conclusões. Você quer conversar sobre isso agora?"
-      }
+      },
+      "group": "safety"
     },
     "shame": {
-      "label": "Riram dele e ele sente vergonha",
-      "intro": "O constrangimento pode ser importante para a criança mesmo que pareça pequeno ao adulto. Escute sem pedir que reviva a cena em detalhes.",
+      "label": "Uma comparação, piada ou humilhação deixou vergonha",
+      "intro": "Uma comparação, piada ou exposição pode acontecer em casa, entre amigos ou na escola. Escute sem minimizar nem pedir que a criança reviva a cena em detalhes; se você participou, reconheça sua parte.",
       "question": "Imagino que tenha sido desconfortável. O que você gostaria que eu entendesse?",
       "follow": "Pergunte se ela quer apenas companhia agora ou ajuda para pensar em um próximo passo.",
       "avoid": "“Foi só uma brincadeira. Não ligue.”",
       "reason": "Minimizar o constrangimento pode fazer a criança sentir que sua experiência não foi ouvida.",
       "today": "Agradeça por ter contado, reconheça o sentimento e evite expor o relato a outras pessoas sem necessidade.",
-      "next": "Se a humilhação se repetir, houver discriminação ou a criança passar a evitar atividades por sofrimento, envolva a escola e considere apoio profissional.",
+      "next": "Se você participou da exposição, faça uma reparação específica sem exigir perdão. Se a humilhação se repetir, houver discriminação ou sofrimento na rotina, envolva adultos seguros e considere apoio profissional; na escola, procure a equipe.",
       "ages": {
         "young": "Você ficou triste ou com vergonha quando riram? Estou aqui para ouvir.",
         "middle": "Como foi para você quando riram? Quer que eu escute ou pense em ajuda com você?",
-        "older": "Você não precisa repetir a cena se não quiser. O que seria uma ajuda respeitosa para você agora?"
-      }
+        "older": "Quero entender o que te machucou sem justificar ninguém antes de ouvir. Se eu participei disso, preciso reconhecer minha parte."
+      },
+      "group": "connection"
     },
     "abandoned": {
       "label": "Diz que ninguém se importa com ele",
@@ -89,7 +94,8 @@ window.MG_CONTENT = {
         "young": "Eu me importo com você. Aconteceu alguma coisa que te deixou assim?",
         "middle": "Quando você diz que ninguém se importa, quero entender como você está se sentindo. Quer me contar?",
         "older": "Eu me importo e quero te levar a sério. Você se sente seguro agora? Que tipo de apoio seria possível para você?"
-      }
+      },
+      "group": "connection"
     },
     "harm": {
       "label": "Relata ameaça, agressão ou falta de proteção",
@@ -105,7 +111,133 @@ window.MG_CONTENT = {
         "young": "Obrigado por me contar. Você está seguro aqui agora? Vou buscar ajuda para cuidar de você.",
         "middle": "Você fez bem em me contar. Está seguro agora? Vou procurar ajuda com você.",
         "older": "Obrigado por confiar em mim. Quero cuidar da sua segurança. Vou explicar quem precisa ajudar e envolver você nas decisões que forem possíveis."
-      }
+      },
+      "group": "safety"
+    },
+    "screens": {
+      "label": "O telefone virou motivo de distância e discussão",
+      "intro": "O uso de telas não revela, sozinho, segredo ou sofrimento. Procure entender o que a criança faz online e como isso participa da rotina, sem começar por uma acusação.",
+      "question": "O que você mais gosta de fazer no celular? Quero conhecer e combinar como cuidar do nosso tempo e da sua segurança.",
+      "follow": "Se não quiser mostrar uma conversa, diferencie privacidade de risco concreto. Explique o acompanhamento e os limites adequados à idade; não exija provas de confiança como condição de escuta.",
+      "avoid": "“Se não está escondendo nada, me dê o celular para eu olhar tudo.”",
+      "reason": "Presumir culpa pode transformar a aproximação em defesa. Limites e supervisão devem ser claros, proporcionais à idade e orientados à proteção.",
+      "today": "Proponha um momento de convivência sem telas para todos, inclusive os adultos. Converse sobre uma atividade digital de que a criança gosta e escolha um combinado concreto de rotina e segurança.",
+      "next": "Retome o combinado e observe sono, rotina e convivência sem atribuir toda dificuldade à tela. Em ameaça, aliciamento, violência ou exposição de conteúdo íntimo, procure proteção adequada agora; não exponha nem peça que a criança encaminhe esse conteúdo.",
+      "ages": {
+        "young": "Quer me mostrar o que você gosta de ver? Vamos olhar juntos um pouco e depois guardar a tela para outra atividade.",
+        "middle": "Quero conhecer o que você gosta de fazer no celular. Podemos combinar um tempo juntos sem telas e como pedir ajuda se algo online incomodar?",
+        "older": "Quero conversar sem te acusar. Como podemos combinar privacidade, segurança online e um tempo de convivência sem telas?"
+      },
+      "trailVariations": [
+        "Se a tela for usada para estudo ou contato com pessoas importantes, diferencie esses usos de outros momentos. Não conclua que há um segredo só pelo uso frequente.",
+        "Se recusar mostrar o aparelho, não trate isso como confissão. Explique limites e acompanhamento adequados à idade; risco concreto exige proteção sem aguardar a trilha.",
+        "Se você também interrompe conversas para olhar a tela, reconheça o próprio hábito. Convide para um combinado da família sem exigir que a criança resolva a relação.",
+        "Se desligar a tela gerar frustração, reconheça o sentimento e sustente o combinado com calma. Não use humilhação ou ameaças para exigir obediência.",
+        "Se houver contato ameaçador, aliciamento ou exposição íntima, procure os serviços de proteção adequados. Não peça imagens nem compartilhe conteúdo da criança em grupos.",
+        "Se o combinado não for viável, reveja horários e necessidades com a criança. Se o uso estiver ligado a sofrimento persistente, considere orientação profissional.",
+        "Reveja se aprendeu a perguntar sobre a experiência online, dar exemplo e explicar limites. Tempo de tela menor não comprova que a criança está segura ou que toda dificuldade foi resolvida."
+      ],
+      "group": "family"
+    },
+    "mistake": {
+      "label": "Tem medo da sua reação e esconde um erro",
+      "intro": "É possível ouvir antes de orientar e ainda manter limites. Não prometa ausência de consequências; primeiro compreenda o que ocorreu e se alguém precisa de proteção.",
+      "question": "Quero ouvir o que aconteceu antes de responder. Depois vamos pensar no cuidado, na responsabilidade e em uma reparação possível.",
+      "follow": "Se a emoção estiver alta, verifique primeiro a segurança e combine uma pausa com retomada. Não peça confissão sob ameaça nem force um relato a um adulto de quem a criança tenha medo.",
+      "avoid": "“O que você aprontou agora? Fale logo, porque vai ter castigo.”",
+      "reason": "A ameaça antes do relato pode aumentar o medo. Diferencie um comportamento que precisa de orientação da violência sofrida pela criança, pela qual ela não é responsável.",
+      "today": "Ouça sem interromper para definir punições. Verifique se alguém se feriu ou está em risco. Depois explique o limite e combine uma ação de reparação adequada à idade, sem humilhar ou expor.",
+      "next": "Acompanhe o combinado e ofereça ajuda para reparar o que for possível. Se o medo envolver agressões ou ameaças de um adulto, priorize um adulto seguro e os serviços adequados; não imponha a conversa com quem provoca o risco.",
+      "ages": {
+        "young": "Pode me contar o que aconteceu. Vou escutar primeiro e ajudar a cuidar do que precisa ser consertado.",
+        "middle": "Obrigado por tentar me contar mesmo com medo. Quero ouvir até o fim; depois pensamos no que você pode reparar e em que ajuda precisa.",
+        "older": "Quero entender antes de reagir. Depois vamos conversar sobre segurança, limites e responsabilidade, sem transformar isso em humilhação."
+      },
+      "trailVariations": [
+        "Se ainda não sabe o que ocorreu, não complete a história com suspeitas. Se alguém estiver em perigo, cuide da segurança antes de qualquer conversa sobre responsabilidade.",
+        "Se a criança estiver assustada demais, aceite uma pausa acompanhada de um próximo momento possível. Não prometa que nada acontecerá só para obter o relato.",
+        "Se sentir vontade de reagir com raiva, faça uma pausa segura e retome quando puder escutar. Se houve violência contra a criança, ela não precisa reparar o que sofreu.",
+        "Se houver um dano que a criança causou, escolha uma reparação possível e proporcional à idade. Não use exposição pública, ameaça ou privação de cuidado como consequência.",
+        "Se for preciso envolver outra pessoa, combine o necessário sem espalhar o relato. Se houver coerção, abuso ou ameaça, procure proteção sem esperar terminar os dias.",
+        "Se o combinado não tiver sido cumprido, procure entender a dificuldade e ajuste a ajuda. Não trate a repetição de um erro como prova de que a criança é mentirosa.",
+        "Reveja como separou escuta, segurança, limites e reparação. Reconheça suas ações sem exigir que a criança passe a contar todos os erros como prova de sucesso."
+      ],
+      "group": "family"
+    },
+    "familyChange": {
+      "label": "Uma separação ou mudança na família mexeu com o vínculo",
+      "intro": "Separação, mudança de casa e ausência de uma pessoa importante podem trazer dúvidas diferentes. Ofereça informações simples sobre a realidade da família, sem presumir uma reação nem envolver a criança nos conflitos adultos.",
+      "question": "Quero te explicar o que já sabemos sobre essa mudança e ouvir o que está difícil para você. O que você gostaria de entender agora?",
+      "follow": "Perguntas podem voltar em outros momentos. Se você ainda não souber uma resposta, diga isso com honestidade e retome quando tiver uma informação concreta. Não peça que a criança escolha lados.",
+      "avoid": "“Isso não vai mudar nada e logo todo mundo volta a ficar junto.”",
+      "reason": "Prometer uma rotina ou reconciliação que você não controla pode confundir. Diga o que sabe e diferencie as decisões dos adultos das responsabilidades da criança.",
+      "today": "Explique quem estará com a criança e o que já está definido na rotina. Em separações, deixe claro que as decisões dos adultos não são culpa nem responsabilidade dela. Não a use como mensageira ou apoio emocional do adulto.",
+      "next": "Cumpra os cuidados que puder combinar e acompanhe como a criança vive a mudança. Busque orientação profissional se o sofrimento persistir ou afetar a rotina. Em violência ou risco, priorize proteção; não force convivência ou aproximação como exercício do guia.",
+      "ages": {
+        "young": "Essa mudança não foi causada por você. Vamos conversar sobre quem vai cuidar de você hoje e o que vai acontecer depois?",
+        "middle": "Você não precisa resolver as decisões dos adultos. Quero explicar o que já sabemos sobre a rotina e ouvir o que te preocupa.",
+        "older": "Você não precisa tomar partido nem cuidar dos sentimentos dos adultos. Podemos conversar sobre o que muda na sua rotina e o que ainda não sabemos?"
+      },
+      "trailVariations": [
+        "Se a mudança for recente, organize o que está realmente definido antes de explicar. Não atribua à criança a tarefa de compreender ou resolver os conflitos adultos.",
+        "Se perguntar quando alguém vai voltar, diga apenas o que sabe. Se não houver uma previsão, reconheça a dúvida e explique quais cuidados estão combinados por agora.",
+        "Se a pergunta se repetir, responda com paciência sem exigir que supere a mudança. Repetir uma dúvida não prova que a explicação falhou.",
+        "Se um combinado precisar mudar, explique de forma simples e antecipe o que for possível. Não prometa encontros ou contato que não dependam de você.",
+        "Se houver desacordo entre adultos, preserve a criança de acusações e mensagens. Se houver violência ou falta de proteção, busque serviços adequados em vez de forçar diálogo.",
+        "Se a criança parecer bem em um momento e triste em outro, acolha essa variação. Se mudanças de sono, rotina ou comportamento preocuparem, considere avaliação profissional.",
+        "Reveja como ofereceu explicações honestas, cuidados previsíveis e espaço para perguntas. O fim da trilha não determina um prazo para a criança se adaptar à mudança."
+      ],
+      "group": "family"
+    },
+    "conflict": {
+      "label": "Toda tentativa de conversar vira uma discussão",
+      "intro": "Sentimentos, comportamentos e limites podem ser tratados separadamente. Ouvir uma discordância não obriga o adulto a abrir mão de um cuidado necessário; sustentar um limite não exige gritar ou humilhar.",
+      "question": "Quero entender o que você tentou me dizer e explicar o limite com calma. Podemos conversar sobre um assunto de cada vez?",
+      "follow": "Se a discussão estiver intensa, interrompa ofensas e combine uma retomada possível. Se houver agressão ou ameaça, cuide da segurança; não force uma conversa em uma situação violenta.",
+      "avoid": "“Enquanto morar aqui, não tem direito de discordar.”",
+      "reason": "A disputa por vencer pode deixar a dificuldade sem compreensão. Explique a regra e o motivo, permitindo que a criança expresse frustração sem ferir outras pessoas.",
+      "today": "Escolha um assunto concreto e um momento mais calmo. Ouça a discordância, explique o limite e o que pode ser combinado. Se você ofendeu ou gritou, reconheça sua parte sem condicionar a reparação ao pedido de desculpas da criança.",
+      "next": "Retome o combinado e ajuste o que for negociável. Conflitos intensos ou recorrentes que afetam a rotina podem precisar de orientação profissional. Ameaças e violência exigem proteção adequada, sem aguardar uma conversa ou a trilha.",
+      "ages": {
+        "young": "Você pode ficar bravo, mas não pode machucar. Vamos parar um pouco e depois você me conta o que queria.",
+        "middle": "Quero ouvir o que você acha que eu não entendi. Você pode discordar; precisamos conversar sem ofensas e eu vou explicar o limite.",
+        "older": "Não quero disputar a última palavra. Quero ouvir sua razão e explicar o que preciso manter; se estivermos alterados, combinamos quando retomar."
+      },
+      "trailVariations": [
+        "Se a discussão começou por vários assuntos juntos, escolha apenas um. Se houver ameaça ou alguém não estiver seguro, priorize proteção antes da conversa.",
+        "Se ainda estiverem muito alterados, faça uma pausa segura com retomada concreta. Não use o silêncio como punição ou retire cuidados básicos.",
+        "Se a criança discordar, procure compreender antes de repetir a regra. Se houver ofensas, interrompa o comportamento sem negar o sentimento ou revidar.",
+        "Se a regra envolver segurança, explique o motivo e o que permanece. Se houver espaço para negociação, combine uma alternativa realista, adequada à idade.",
+        "Se os conflitos se repetirem e desgastarem a rotina, considere orientação profissional. Se houver violência, procure os serviços adequados; o app não mede nem trata risco.",
+        "Se o combinado não funcionar, reveja a clareza e a viabilidade das regras. Reconheça quando você mesmo não cumpriu o que prometeu.",
+        "Reveja como escutou, sustentou limites e retomou após uma pausa. O aprendizado do adulto não depende de a criança concordar com todas as regras."
+      ],
+      "group": "family"
+    },
+    "repair": {
+      "label": "Minha fala machucou e quero retomar a conversa",
+      "intro": "Uma comparação, bronca pública ou resposta apressada pode pedir reparação. Reconheça a própria atitude com clareza, sem transformar a conversa em uma obrigação de perdoar ou tranquilizar o adulto.",
+      "question": "Quero reconhecer que a forma como falei foi inadequada. Sinto muito. Se você quiser, quero ouvir como foi para você e explicar o que vou tentar fazer diferente.",
+      "follow": "Se não quiser falar ou aceitar o pedido de desculpas, respeite a pausa e mantenha os cuidados. Uma reparação inclui atitudes consistentes depois da conversa.",
+      "avoid": "“Desculpa, mas você me fez perder a paciência. Agora me dê um abraço.”",
+      "reason": "Condicionar o pedido de desculpas ao comportamento da criança ou exigir afeto desloca a responsabilidade do adulto. Nomeie a sua atitude e o que pretende mudar.",
+      "today": "Procure um momento reservado, reconheça de forma específica o que você disse ou fez e peça desculpas sem justificativas que culpem a criança. Não exija perdão imediato, abraço ou relato de sentimentos.",
+      "next": "Cumpra uma mudança possível, como pausar antes de responder ou não corrigir diante de outras pessoas. Se humilhações se repetirem ou você perceber dificuldade em interromper reações agressivas, busque apoio profissional. Em violência ou risco, priorize a proteção da criança agora.",
+      "ages": {
+        "young": "Eu falei de um jeito que não foi legal. Sinto muito. Vou tentar falar sem gritar. Você não precisa me abraçar nem falar agora.",
+        "middle": "Comparar você ou falar assim na frente dos outros não foi uma boa atitude minha. Sinto muito. Quero escutar, se você quiser, e mudar a forma de responder.",
+        "older": "Quero reconhecer minha parte sem me justificar pelo seu comportamento. Não espero perdão imediato; posso te ouvir e mostrar a mudança nas minhas atitudes."
+      },
+      "trailVariations": [
+        "Se não lembra as palavras exatas, reconheça a atitude sem pedir que a criança prove que se machucou. Se houve violência, procure proteção e apoio, não apenas uma frase de reparação.",
+        "Se a criança não quiser conversar, diga que o pedido de desculpas não depende de resposta e aceite outra ocasião. Não coloque sobre ela a obrigação de aliviar sua culpa.",
+        "Se sentir vontade de acrescentar “mas você também”, separe a conversa sobre sua atitude de qualquer orientação necessária sobre o comportamento dela.",
+        "Se puder fazer diferente, escolha uma mudança observável nas suas ações, como interromper comparações. Não prometa nunca mais errar nem peça afeto em troca.",
+        "Se humilhações ou reações agressivas se repetirem, procure apoio profissional para o adulto e cuidados adequados à criança. Em perigo, a proteção não pode esperar os dias.",
+        "Se escorregar novamente, reconheça sem exigir que a criança esqueça. Retome o compromisso e busque ajuda para sustentar a mudança quando necessário.",
+        "Reveja se assumiu responsabilidade, respeitou o tempo da criança e começou uma mudança concreta. A trilha não comprova que a confiança foi restabelecida nem exige perdão."
+      ],
+      "group": "family"
     }
   },
   "days": [
@@ -240,5 +372,19 @@ window.MG_CONTENT = {
     }
   },
   "repair": "Acho que respondi rápido demais. Quero te ouvir melhor. Você quer retomar agora ou em outro momento?",
-  "professional": "Procure orientação profissional quando o sofrimento for intenso, persistente ou estiver afetando sono, alimentação, frequência escolar ou outras partes da rotina. Não é preciso esperar piorar. A escola pode ajudar a entender o contexto; a avaliação de saúde cabe a profissionais qualificados. Em risco imediato ou falta de proteção, priorize os serviços adequados agora."
+  "professional": "Procure orientação profissional quando o sofrimento for intenso, persistente ou estiver afetando sono, alimentação, frequência escolar ou outras partes da rotina. Não é preciso esperar piorar. A escola pode ajudar a entender o contexto; a avaliação de saúde cabe a profissionais qualificados. Em risco imediato ou falta de proteção, priorize os serviços adequados agora.",
+  "groups": [
+    {
+      "id": "family",
+      "title": "Conversas em casa e mudanças na família"
+    },
+    {
+      "id": "connection",
+      "title": "Silêncio, vínculos e convivência"
+    },
+    {
+      "id": "safety",
+      "title": "Medo, proteção e apoio"
+    }
+  ]
 };

@@ -5,8 +5,8 @@ Aplicativo educativo para mães, pais e responsáveis. A proposta é consultar u
 ## Conteúdo e navegação
 
 - Meu guia: situação + faixa etária (4–6, 7–10 ou 11 anos ou mais), abertura, resposta a evitar, próximos apoios, TXT e impressão.
-- Trilha opcional de sete dias: disponível para cada uma das 21 combinações, com parágrafo explicativo, variações, cuidado por idade, checkboxes, progresso, revisão do responsável no dia sete, prévia e impressão integral. Pausar ou repetir é permitido; risco exige apoio imediato.
-- Situações: silêncio/“normal”, mais tempo sozinho, exclusão/rejeição, medo, vergonha, sensação de desamparo e ameaça/agressão/falta de proteção. São cenas ilustrativas, não casos reais.
+- Trilha opcional de sete dias: disponível para cada uma das 36 combinações, com parágrafo explicativo, variações, cuidado por idade, checkboxes, progresso, revisão do responsável no dia sete, prévia e impressão integral. Pausar ou repetir é permitido; risco exige apoio imediato.
+- Situações: 12 contextos organizados em conversas em família, silêncio/vínculos/convivência e medo/proteção. Novos casos de telas, medo de contar um erro, separação/mudança familiar, discussões sobre limites e reparação de fala do adulto. Os sete casos anteriores continuam disponíveis; rejeição e vergonha também abrangem família e amizades. São cenas ilustrativas, não casos reais.
 - Ferramentas de conversa: sete práticas independentes, consultáveis em qualquer ordem. Marcar uso é opcional e não mede a criança.
 - Frases e recursos: convite, reparação de resposta apressada, pausa e modelo para a escola.
 - Proteção: apoio profissional e serviços adequados sem oferta comercial.

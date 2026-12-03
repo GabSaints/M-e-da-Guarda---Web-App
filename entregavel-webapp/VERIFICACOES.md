@@ -1,7 +1,7 @@
-# Verificações — trilha opcional de sete dias
+# Verificações — novos fluxos de 02/12/2026
 
-node verify.cjs: 547 verificações com DOM simulado passaram. Além dos fluxos anteriores, cobrem todas as 21 trilhas (147 dias), existência dos parágrafos e variações, adaptação etária, fechamento no dia sete, progresso independente por combinação, marcar/desmarcar, conclusão, exportação TXT, conteúdo da prévia e impressão, limpeza, dados inválidos e ausência de persistência automática. Backup/restauração preservam os dias e rejeitam valores inválidos, situações inexistentes e campos extras.
+node verify.cjs: 895 verificações com DOM simulado passaram. Cobrem as 36 combinações de 12 situações e três faixas etárias; perguntas, cuidados e ações contextuais; validação, cópia e TXT; 36 trilhas com sete dias (252 orientações), marcações independentes, conclusão/desmarcação, prévia e documento para impressão; backup, restauração, rejeição de arquivo inválido, compatibilidade de backup anterior e ausência de persistência automática de contexto. Verificada cobertura das categorias e manutenção dos caminhos anteriores.
 
-JavaScript verificado com node --check. DOM simulado não substitui revisão visual. A interface e a prévia de impressão devem ser conferidas na implantação em celular e desktop. O diálogo nativo de impressão não é automatizado, pois bloqueou o controle da aba na revisão anterior; a prévia do próprio app permite conferir o mesmo documento antes de imprimir. Nenhuma impressão física é enviada pelos testes.
+JavaScript verificado com node --check. DOM simulado não valida layout. A revisão da implantação no navegador complementa esses testes. Não é disparada impressão física ou automatizado o diálogo nativo de impressão; a prévia do próprio aplicativo permite conferir o conteúdo.
 
-Sem certificação de atendimento, proteção de acesso ou serviços externos. Conteúdo educativo sujeito à revisão profissional.
+Sem validação de serviços de acesso, pagamento ou atendimento externos. Nenhum relato real de criança foi utilizado.
